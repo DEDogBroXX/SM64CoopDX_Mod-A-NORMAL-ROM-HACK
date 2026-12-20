@@ -1,0 +1,3 @@
+-- name: A Normal ROM Hack (My Hack)
+-- description: A Normal ROM Hack, Created by Torbi. Credits — Map Models: Forest Map Model (B3313), Map Model (me). Music: SMW Castle (Remix) by Dark koji, Do the Mario (Remastered) by Markykku, Frosted Frost Caverns (B3313), 1st Floor by 𝖜𝖆𝖘𝖙𝖊𝖔𝖋𝖇𝖑𝖔𝖔𝖉, Koopa's Theme (Metal Remix) by Rudi Edsall, Flying Fortress & Boss by Greenfield, Toadwood Forest by Yoko Shimomura. Textures: Entity Textures & Camera Icon Textures (me), Map Textures (Super Mario 64 Team & Beta Team). Have Fun.\n\nAuthor: Torbi132.\n\nPorted by \\#0056bb\\\D\\#0056ff\\o\\#0080ff\\g\\#00aaff\\B\\#00d4ff\\r\\#00b7ff\\o\
+-- incompatible: romhack
